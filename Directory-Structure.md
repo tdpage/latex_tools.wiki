@@ -62,7 +62,7 @@ tdpage-lab-report/
 +-- tdpage_lab-report.tex
 ````
 
-## Homework submission
+### Homework submission
 A four-problem homework submission with an image for every problem could look like this.
 ```
 tdpage_homework/
