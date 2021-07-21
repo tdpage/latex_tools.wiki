@@ -1,4 +1,3 @@
-# latexmakefolder
 The latexmakefolder script sets up a basic file structure for a LaTeX document. This structure consists of the main top-level directory, five subdirectories, and a main document file. The subdirectories hold additional latex files that are included in the main file. For more information on the directory structure, refer to [this page](https://github.com/tdpage/latex_tools/wiki/Directory-Structure).
 
 The options for latexmakefolder provide a way to entire information into the template structure from the command line. These options and their arguments are:
