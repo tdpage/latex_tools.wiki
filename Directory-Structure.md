@@ -1,6 +1,6 @@
-# LaTeX Folder Structure
+# LaTeX Directory Structure
 
-The folder structure of a single LaTeX document using this toolset contains everything that document needs to be self-contained.
+The directory structure of a single LaTeX document using this toolset contains everything that document needs to be self-contained.
 
 When run for the first time with no options, the directory structure created will have four empty subdirectories and one LaTeX document. After working with the document for some time, it will include more user-added files such as tables and images or LaTeX generated images as output and build files. 
 
@@ -21,17 +21,17 @@ This directory is assumed to be the working directory for all of the tools in th
 ## `img/`
 The `img/` subdirectory holds every source image file (in any format) and the LaTeX file specifying captions, labels, and other information for that image. There will likely be two files per image in this subdirectory assuming every image has a separate source file. If using Tikz or some other drawing package, then there may only be one file associated with that graphic. Additional subdirectories within `img/` can be created for further organization. 
 
-The script latexnewimg places its output files here by default.
+The script [latexnewimg](https://github.com/tdpage/latex_tools/wiki/latexnewimg) places its output files here by default.
 
 ## `circuit/`
 The `circuit/` subdirectory holds the LaTeX files specifying a circuit graphic and any captions, labels, and other information associated with that graphic. Circuit files are assumed to be created using circuitikz. 
 
-The script latexnewcircuit places its output files here by default.
+The script [latexnewcircuit](https://github.com/tdpage/latex_tools/wiki/latexnewcircuit) places its output files here by default.
 
 ## `table/`
-The `circuit/` subdirectory holds the LaTeX files specifying a table and any captions, labels, and other information associated with that table. 
+The `table/` subdirectory holds the LaTeX files specifying a table and any captions, labels, and other information associated with that table. 
 
-The script latexnewtable places its output files here by default.
+The script [latexnewtable](https://github.com/tdpage/latex_tools/wiki/latexnewtable) places its output files here by default.
 
 ## `tex/`
 The `tex/` subdirectory holds any other LaTeX files not suitable for the other subdirectories. Such files may be cover pages, individual body sections, homework problems, or any other excerpts that are too lengthy to be appropriate for the main document body. 
